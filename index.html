@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flores Amarillas para Ti 💛</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Header con mensaje principal -->
+        <header class="main-header">
+            <h1 class="title">Para Ti, Mi Amor 💛</h1>
+            
+        </header>
+
+        <!-- Barra de herramientas -->
+        <div class="toolbar" role="toolbar" aria-label="Acciones de la página">
+            <button id="btnCarta" class="btn primary" aria-haspopup="dialog">Abrir carta</button>
+            <button id="btnCompartir" class="btn">Compartir</button>
+            <label class="toggle"><input type="checkbox" id="toggleSorpresa"> Modo sorpresa</label>
+            <label class="toggle"><input type="checkbox" id="toggleMotion"> Reducir movimiento</label>
+        </div>
+
+        <!-- Pétalos cayendo -->
+        <div class="falling-petals">
+            <div class="petal petal-1"></div>
+            <div class="petal petal-2"></div>
+            <div class="petal petal-3"></div>
+            <div class="petal petal-4"></div>
+            <div class="petal petal-5"></div>
+            <div class="petal petal-6"></div>
+            <div class="petal petal-7"></div>
+            <div class="petal petal-8"></div>
+            <div class="petal petal-9"></div>
+            <div class="petal petal-10"></div>
+            <div class="petal petal-11"></div>
+            <div class="petal petal-12"></div>
+        </div>
+
+        <!-- Mariposas volando -->
+        <div class="butterflies">
+            <div class="butterfly butterfly-1">🦋</div>
+            <div class="butterfly butterfly-2">🦋</div>
+            <div class="butterfly butterfly-3">🦋</div>
+        </div>
+
+        <!-- Flores flotantes -->
+        <div class="floating-flowers">
+            <div class="flower flower-1" data-message="Eres tan hermosa como estas flores amarillas 🌻"></div>
+            <div class="flower flower-2" data-message="Tu sonrisa ilumina mi día como el sol ☀️"></div>
+            <div class="flower flower-3" data-message="Cada pétalo representa un te amo 💛"></div>
+            <div class="flower flower-4" data-message="Eres mi flor favorita en este jardín de la vida 🌸"></div>
+            <div class="flower flower-5" data-message="Como estas flores, mi amor por ti nunca se marchita 🌺"></div>
+            <div class="flower flower-6" data-message="Eres el girasol que siempre busca mi luz 🌻"></div>
+            <div class="flower" data-message="En el jardín de mi corazón, tú eres la única flor 💐"></div>
+            <div class="flower" data-message="Cada día contigo es primavera eterna 🌷"></div>
+        </div>
+
+        <!-- Jardín de flores decorativo -->
+        <div class="bottom-garden">
+            <div class="garden-flower sunflower"></div>
+            <div class="garden-flower daisy"></div>
+            <div class="garden-flower tulip"></div>
+            <div class="garden-flower rose"></div>
+            <div class="garden-flower sunflower"></div>
+            <div class="garden-flower daisy"></div>
+            <div class="garden-flower tulip"></div>
+            <div class="garden-flower rose"></div>
+        </div>
+
+        <!-- Flores en las esquinas -->
+        <div class="corner-flowers">
+            <div class="corner-flower top-left"></div>
+            <div class="corner-flower top-right"></div>
+            <div class="corner-flower bottom-left"></div>
+            <div class="corner-flower bottom-right"></div>
+        </div>
+
+        <!-- Sección principal con mensaje -->
+        <main class="main-content">
+            <div class="message-card">
+                <div class="flower-icon">🌻</div>
+                <h2>Eres mi Sol</h2>
+                <p>Como estas flores amarillas que brillan con la luz del sol, tú iluminas cada día de mi vida con tu sonrisa.</p>
+            </div>
+
+            <div class="message-card">
+                <div class="flower-icon">🌼</div>
+                <h2>Mi Primavera Eterna</h2>
+                <p>Cada momento contigo es como un jardín lleno de flores amarillas, donde la felicidad florece sin cesar.</p>
+            </div>
+
+            <div class="message-card">
+                <div class="flower-icon">🌻</div>
+                <h2>Amor Dorado</h2>
+                <p>Tu amor es como el oro de estas flores, valioso, puro y eterno. Gracias por ser mi tesoro más preciado.</p>
+            </div>
+        </main>
+
+        <!-- Sección de foto especial -->
+        <section class="photo-section">
+            <div class="photo-container">
+                <div class="photo-frame">
+                    <img src="foto-flores.jpg" alt="Mi amor entre flores amarillas" class="main-photo">
+                    <div class="photo-overlay">
+                        <div class="floating-hearts">
+                            <span class="heart">💛</span>
+                            <span class="heart">🌻</span>
+                            <span class="heart">💛</span>
+                            <span class="heart">🌼</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="photo-message">
+                    <h3>Tan hermosa como las flores que te rodean</h3>
+                    <p>En este campo de flores amarillas, tu sonrisa brilla más que el sol ☀️</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección interactiva -->
+        <section class="interactive-section">
+            <h3>Haz clic en las flores para descubrir más mensajes 💛</h3>
+            <div class="flower-garden">
+                <div class="interactive-flower" data-message="Eres la razón por la que cada amanecer es hermoso">🌻</div>
+                <div class="interactive-flower" data-message="Tu risa es la melodía más dulce que existe">🌼</div>
+                <div class="interactive-flower" data-message="Contigo, todos los días son 21 de septiembre">🌻</div>
+                <div class="interactive-flower" data-message="Eres mi flor favorita en el jardín de la vida">🌼</div>
+                <div class="interactive-flower" data-message="Tu amor hace que mi corazón florezca">🌻</div>
+            </div>
+            <div class="message-display" id="messageDisplay">
+                <p>💛 Selecciona una flor para leer un mensaje especial 💛</p>
+            </div>
+        </section>
+
+        <!-- Corazón con flores -->
+        <section class="heart-section">
+            <div class="flower-heart">
+                <div class="heart-flower">🌻</div>
+                <div class="heart-flower">🌼</div>
+                <div class="heart-flower">🌻</div>
+                <div class="heart-flower">🌼</div>
+                <div class="heart-flower">🌻</div>
+                <div class="heart-flower">🌼</div>
+                <div class="heart-flower">🌻</div>
+                <div class="heart-flower">🌼</div>
+            </div>
+            <p class="heart-message">Mi corazón está lleno de flores amarillas por ti</p>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Con todo mi amor en este día especial 💛</p>
+           
+        </footer>
+    </div>
+
+    <!-- Modal Carta de Amor -->
+    <div class="modal hidden" id="modalCarta" role="dialog" aria-modal="true" aria-labelledby="modalCartaTitulo">
+        <div class="modal-content">
+            <button class="modal-close" id="cerrarCarta" aria-label="Cerrar carta">✕</button>
+            <h3 id="modalCartaTitulo">Mi cartita para ti 💌</h3>
+            <p>
+                Hoy no vengo con un ramo en las manos, sino con un rincón creado solo para ti. Un jardín hecho de palabras y de amor, donde en cada letra hay un “Te Amo” y en cada respiro un recuerdo contigo. Gracias por iluminar mis días, por tu risa, tu abrazo. Prometo cuidar tu corazón como a la flor más bella: con ternura infinita y todo mi amor. 💛✨💛
+            </p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
